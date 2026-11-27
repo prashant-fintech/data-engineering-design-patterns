@@ -1,0 +1,13 @@
+version,operation,predicate,files_added,files_removed,rows_inserted,rows_updated,rows_deleted
+0,WRITE,,1,,0,,
+1,MERGE,"[""(txn_id#38887 = txn_id#38867)""]",1,0,4,0,0
+2,MERGE,"[""(txn_id#41205 = txn_id#41185)""]",1,1,1,2,0
+3,MERGE,"[""(txn_id#42943 = txn_id#42923)""]",1,1,1,2,0
+4,MERGE,"[""(txn_id#44681 = txn_id#44661)""]",1,1,2,1,0
+5,MERGE,"[""(txn_id#46419 = txn_id#46399)""]",1,1,1,1,0
+6,MERGE,"[""(txn_id#48157 = txn_id#48137)""]",1,1,0,0,0
+7,MERGE,"[""(txn_id#49895 = txn_id#49875)""]",1,1,0,0,0
+8,MERGE,"[""(txn_id#50572 = txn_id#50552)""]",1,1,0,0,0
+9,MERGE,"[""(txn_id#51978 = txn_id#51958)""]",1,1,0,0,0
+10,MERGE,"[""(txn_id#53384 = txn_id#53364)""]",1,1,0,0,0
+11,MERGE,"[""(txn_id#55677 = txn_id#55588)""]",1,1,0,0,0

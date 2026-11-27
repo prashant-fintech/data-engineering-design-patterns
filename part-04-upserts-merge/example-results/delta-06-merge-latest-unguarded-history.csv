@@ -1,0 +1,8 @@
+version,operation,predicate,files_added,files_removed,rows_inserted,rows_updated,rows_deleted
+0,WRITE,,1,,0,,
+1,MERGE,"[""(txn_id#64109 = txn_id#64123)""]",1,0,4,0,0
+2,MERGE,"[""(txn_id#66427 = txn_id#66441)""]",1,1,1,2,0
+3,MERGE,"[""(txn_id#68163 = txn_id#68177)""]",1,1,1,2,0
+4,MERGE,"[""(txn_id#69899 = txn_id#69913)""]",1,1,2,1,0
+5,MERGE,"[""(txn_id#71635 = txn_id#71649)""]",1,1,1,1,0
+6,MERGE,"[""(txn_id#73371 = txn_id#73385)""]",1,1,0,4,0

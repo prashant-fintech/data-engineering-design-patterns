@@ -1,0 +1,7 @@
+version,operation,predicate,files_added,files_removed,rows_inserted,rows_updated,rows_deleted
+0,WRITE,,1,,0,,
+1,WRITE,event_at >= '2026-10-01 00:00:00' AND event_at < '2026-10-02 00:00:00',1,0,5,,0
+2,WRITE,event_at >= '2026-10-02 00:00:00' AND event_at < '2026-10-03 00:00:00',1,0,3,,0
+3,WRITE,event_at >= '2026-10-03 00:00:00' AND event_at < '2026-10-04 00:00:00',1,0,4,,0
+4,WRITE,event_at >= '2026-10-04 00:00:00' AND event_at < '2026-10-05 00:00:00',1,0,4,,0
+5,WRITE,event_at >= '2026-10-05 00:00:00' AND event_at < '2026-10-06 00:00:00',1,0,2,,0

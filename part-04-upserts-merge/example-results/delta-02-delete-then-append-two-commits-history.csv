@@ -1,0 +1,11 @@
+version,operation,predicate,files_added,files_removed,rows_inserted,rows_updated,rows_deleted
+0,WRITE,,1,,0,,
+1,WRITE,,1,,4,,
+2,DELETE,"[""txn_id#10842 IN (T-01,T-05,T-02)""]",1,1,,,2
+3,WRITE,,1,,3,,
+4,DELETE,"[""txn_id#12571 IN (T-04,T-06,T-05)""]",1,2,,,2
+5,WRITE,,1,,3,,
+6,DELETE,"[""txn_id#14300 IN (T-06,T-07,T-08)""]",1,1,,,1
+7,WRITE,,1,,3,,
+8,DELETE,"[""txn_id#17277 IN (T-08,T-09)""]",1,1,,,1
+9,WRITE,,1,,2,,
