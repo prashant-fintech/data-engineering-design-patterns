@@ -1,0 +1,4 @@
+version,operation,mode,predicate,partition_by,files_added,files_removed,rows_written,rows_deleted
+0,WRITE,ErrorIfExists,,"[""trade_date""]",0,,0,
+1,WRITE,Overwrite,trade_date = DATE'2026-10-05',[],1,0,3,0
+2,WRITE,Overwrite,trade_date = DATE'2026-10-07',[],1,0,3,0

@@ -1,0 +1,7 @@
+version,operation,mode,predicate,partition_by,files_added,files_removed,rows_written,rows_deleted
+0,WRITE,ErrorIfExists,,"[""trade_date""]",0,,0,
+1,WRITE,Overwrite,,[],1,,3,
+2,WRITE,Overwrite,,[],2,,3,
+3,WRITE,Overwrite,,[],1,,3,
+4,WRITE,Overwrite,,[],2,,3,
+5,WRITE,Overwrite,,[],2,,3,

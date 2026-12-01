@@ -35,7 +35,7 @@ docker compose run --rm lab python -m unittest -v test_partition_overwrite
 ```
 
 On Docker Desktop for Windows, with the table on a bind mount, the Delta
-script and the tests each take several minutes.
+script took about 12 minutes.
 
 Then stop Postgres:
 
